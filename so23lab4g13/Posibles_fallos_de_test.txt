@@ -1,0 +1,3 @@
+Dada nuestra implementación hay dos test que van a fallar:
+Uno es test_read_log_file porque el fs.log se crea cuando ocurre algún read/write.
+El otro es test_logfile_persists_after_remount no entendemos que por qué puede fallar pero si se monta y desmonta "a mano" si persiste y contiene lo mismo que antes de ser desmontado
